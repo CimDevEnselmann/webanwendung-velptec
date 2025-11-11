@@ -1,0 +1,19 @@
+ # Entwicklungsumgebung
+ .vs/
+ .vscode/
+ *.suo
+ *.user
+ *.userosscache
+ *.sln.docstates
+
+ # Build- und temporäre Dateien
+ bin/
+ obj/
+ tmp/
+ *.log
+ # Paketmanager-Abhängigkeiten
+ node_modules/
+ packages/
+ # Sonstiges
+ *.DS_Store
+ Thumbs.db
